@@ -1,0 +1,10 @@
+{
+  "appId": "com.styll.localtools",
+  "appName": "LocalTools",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#09090B"
+  }
+}

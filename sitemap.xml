@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>./</loc></url>
+  <url><loc>./#/tool/merge-pdf</loc></url>
+  <url><loc>./#/tool/split-pdf</loc></url>
+  <url><loc>./#/tool/organize-pdf</loc></url>
+  <url><loc>./#/tool/images-to-pdf</loc></url>
+  <url><loc>./#/tool/pdf-to-images</loc></url>
+  <url><loc>./#/tool/watermark-pdf</loc></url>
+  <url><loc>./#/tool/page-numbers-pdf</loc></url>
+  <url><loc>./#/tool/compress-pdf</loc></url>
+  <url><loc>./#/tool/compress-image</loc></url>
+  <url><loc>./#/tool/resize-image</loc></url>
+  <url><loc>./#/tool/convert-image</loc></url>
+  <url><loc>./#/tool/crop-image</loc></url>
+  <url><loc>./#/tool/metadata-stripper</loc></url>
+  <url><loc>./#/tool/json-formatter</loc></url>
+  <url><loc>./#/tool/base64</loc></url>
+  <url><loc>./#/tool/url-encoder</loc></url>
+  <url><loc>./#/tool/uuid-generator</loc></url>
+  <url><loc>./#/tool/regex-tester</loc></url>
+  <url><loc>./#/tool/markdown-previewer</loc></url>
+  <url><loc>./#/tool/snippet-vault</loc></url>
+  <url><loc>./#/tool/jwt-decoder</loc></url>
+  <url><loc>./#/tool/color-tool</loc></url>
+  <url><loc>./#/tool/gradient-generator</loc></url>
+  <url><loc>./#/tool/box-shadow</loc></url>
+  <url><loc>./#/tool/border-radius</loc></url>
+  <url><loc>./#/tool/text-utilities</loc></url>
+  <url><loc>./#/tool/diff-checker</loc></url>
+  <url><loc>./#/tool/password-generator</loc></url>
+  <url><loc>./#/tool/qr-generator</loc></url>
+</urlset>

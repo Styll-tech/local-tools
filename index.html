@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>LocalTools – Free online tools that run on your device</title>
+    <meta
+      name="description"
+      content="All-in-one browser tools that run 100% on your device. No uploads, no accounts."
+    />
+    <meta name="theme-color" content="#09090B" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="LocalTools – Free online tools that run on your device"
+    />
+    <meta
+      property="og:description"
+      content="All-in-one browser tools that run 100% on your device. No uploads, no accounts."
+    />
+    <meta property="og:image" content="./assets/icons/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="LocalTools – Free online tools that run on your device"
+    />
+    <meta
+      name="twitter:description"
+      content="All-in-one browser tools that run 100% on your device. No uploads, no accounts."
+    />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("app_theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./css/themes.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="header-left">
+          <button
+            type="button"
+            id="menu-toggle"
+            class="btn btn-ghost icon-btn mobile-only"
+            aria-label="Open navigation menu"
+            aria-controls="app-sidebar"
+            aria-expanded="false"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="sidebar-collapse-btn"
+            class="btn btn-ghost theme-toggle-btn desktop-only"
+            aria-label="Collapse sidebar (B)"
+            title="Toggle sidebar (B)"
+            aria-expanded="true"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+          </button>
+
+          <a href="#/" class="brand-link" aria-label="LocalTools Home">
+            <svg
+              class="brand-logo"
+              width="32"
+              height="32"
+              viewBox="0 0 64 64"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect width="64" height="64" rx="14" fill="#0B1020"></rect>
+              <defs>
+                <linearGradient
+                  id="planetGrad"
+                  x1="18"
+                  y1="18"
+                  x2="46"
+                  y2="46"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop offset="0%" stop-color="#3B82F6"></stop>
+                  <stop offset="100%" stop-color="#8B5CF6"></stop>
+                </linearGradient>
+              </defs>
+              <circle cx="32" cy="32" r="13" fill="url(#planetGrad)"></circle>
+              <ellipse
+                cx="32"
+                cy="32"
+                rx="23"
+                ry="9"
+                transform="rotate(-24 32 32)"
+                stroke="#FFFFFF"
+                stroke-width="2.75"
+              ></ellipse>
+              <circle cx="49" cy="22" r="3.5" fill="#3B82F6"></circle>
+            </svg>
+            <span class="brand-name">LocalTools</span>
+          </a>
+        </div>
+
+        <div class="header-right">
+          <button
+            type="button"
+            id="palette-trigger"
+            class="btn btn-secondary header-search-btn"
+            aria-label="Search tools (Ctrl+K)"
+            title="Search tools (Ctrl+K)"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span class="header-search-label">Search</span>
+            <kbd class="kbd-hint">Ctrl+K</kbd>
+          </button>
+
+          <button
+            type="button"
+            id="shortcuts-trigger"
+            class="btn btn-ghost theme-toggle-btn desktop-only"
+            aria-label="Keyboard shortcuts (?)"
+            title="Keyboard shortcuts (?)"
+          >
+            <span aria-hidden="true">?</span>
+          </button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn-ghost theme-toggle-btn"
+            aria-label="Switch theme"
+            title="Toggle dark/light theme"
+          >
+            <span id="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+      <div class="app-body">
+        <aside
+          id="app-sidebar"
+          class="app-sidebar"
+          aria-label="Tool categories"
+        >
+          <div class="sidebar-header mobile-only">
+            <span class="sidebar-title">Categories</span>
+            <button
+              type="button"
+              id="sidebar-close"
+              class="btn btn-ghost icon-btn"
+              aria-label="Close navigation menu"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+          <nav id="sidebar-nav" class="sidebar-nav"></nav>
+          <div class="sidebar-footer">
+            <button
+              type="button"
+              id="offline-status-btn"
+              class="btn btn-ghost offline-status-btn"
+              title="Privacy, offline status & local data"
+            >
+              <span id="offline-status-dot" class="status-dot is-pending" aria-hidden="true"></span>
+              <span id="offline-status-text">Local Only</span>
+            </button>
+            <button
+              type="button"
+              id="sidebar-shortcuts-btn"
+              class="btn btn-ghost offline-status-btn"
+              title="Keyboard shortcuts (?)"
+              aria-label="Keyboard shortcuts (?)"
+            >
+              <span class="nav-link-icon" aria-hidden="true">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </span>
+              <span class="sidebar-footer-label">Keyboard Shortcuts</span>
+              <kbd class="kbd-hint sidebar-footer-kbd">?</kbd>
+            </button>
+          </div>
+        </aside>
+
+        <main id="main-content" class="app-main" tabindex="-1">
+          <div id="app-view" class="app-container"></div>
+        </main>
+      </div>
+
+      <nav
+        id="mobile-bottom-nav"
+        class="mobile-bottom-nav mobile-only"
+        aria-label="Mobile navigation"
+      >
+        <a href="#/" class="bottom-nav-item" data-bottom-route="home">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span>Home</span>
+        </a>
+
+        <button
+          type="button"
+          id="bottom-search-btn"
+          class="bottom-nav-item"
+          aria-label="Search tools"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search</span>
+        </button>
+
+        <button
+          type="button"
+          id="bottom-menu-btn"
+          class="bottom-nav-item"
+          aria-label="Open tool categories"
+          aria-controls="app-sidebar"
+          aria-expanded="false"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Tools</span>
+        </button>
+
+        <button
+          type="button"
+          id="bottom-theme-btn"
+          class="bottom-nav-item"
+          aria-label="Switch theme"
+        >
+          <span id="bottom-theme-icon" aria-hidden="true"></span>
+          <span id="bottom-theme-label">Theme</span>
+        </button>
+      </nav>
+    </div>
+
+    <noscript>
+      <div class="noscript-banner">
+        JavaScript is required to run these browser tools. Please enable
+        JavaScript and reload.
+      </div>
+    </noscript>
+
+    <script>
+      if (window.location.protocol === 'file:') {
+        var view = document.getElementById('app-view');
+        if (view) {
+          view.innerHTML =
+            '<section class="card stack">' +
+            '<div class="alert alert-error stack">' +
+            '<h1>Local Server Required</h1>' +
+            '<p>LocalTools cannot run ES modules directly from <code>file://</code>.</p>' +
+            '<p>Run <code>python server.py</code> in the project folder and open <a href="http://127.0.0.1:8080">http://127.0.0.1:8080</a>.</p>' +
+            '</div>' +
+            '</section>';
+        }
+      }
+    </script>
+
+    <script type="module" src="./core/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,159 @@
+:root {
+  /* Brand & accent tokens */
+  --accent: #3B82F6;
+  --accent-hover: #2563EB;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --accent-border: rgba(59, 130, 246, 0.28);
+  --violet: #8B5CF6;
+  --white: #FFFFFF;
+
+  /* Legacy aliases mapped to new tokens */
+  --bg-dark: #09090B;
+  --blue: var(--accent);
+  --blue-strong: var(--accent-hover);
+
+  /* Radii & spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --header-height: 58px;
+  --bottom-nav-height: 64px;
+  --sidebar-width: 256px;
+  --container-max: 1380px;
+  --touch-min: 44px;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-base: #09090B;
+  --bg-surface: #0E0E11;
+  --bg-card: #141418;
+  --bg-card-hover: #1C1C22;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+
+  --accent: #3B82F6;
+  --accent-hover: #2563EB;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --accent-border: rgba(59, 130, 246, 0.28);
+  --nav-active-text: #60A5FA;
+
+  --header-bg: rgba(14, 14, 17, 0.82);
+  --kbd-bg: rgba(255, 255, 255, 0.05);
+  --hero-glow: radial-gradient(600px circle at 20% 0%, rgba(59, 130, 246, 0.12), transparent 70%);
+
+  /* Category accents (dark) */
+  --cat-pdf-color: #fb7185;
+  --cat-pdf-bg: rgba(251, 113, 133, 0.12);
+  --cat-pdf-border: rgba(251, 113, 133, 0.26);
+  --cat-image-color: #34d399;
+  --cat-image-bg: rgba(52, 211, 153, 0.12);
+  --cat-image-border: rgba(52, 211, 153, 0.26);
+  --cat-developer-color: #60a5fa;
+  --cat-developer-bg: rgba(96, 165, 250, 0.12);
+  --cat-developer-border: rgba(96, 165, 250, 0.26);
+  --cat-design-color: #c084fc;
+  --cat-design-bg: rgba(192, 132, 252, 0.12);
+  --cat-design-border: rgba(192, 132, 252, 0.26);
+  --cat-text-color: #fbbf24;
+  --cat-text-bg: rgba(251, 191, 36, 0.12);
+  --cat-text-border: rgba(251, 191, 36, 0.26);
+  --cat-utilities-color: #22d3ee;
+  --cat-utilities-bg: rgba(34, 211, 238, 0.12);
+  --cat-utilities-border: rgba(34, 211, 238, 0.26);
+
+  /* Aliases for existing components */
+  --bg-page: var(--bg-base);
+  --bg-surface-elevated: var(--bg-card);
+  --bg-hover: var(--bg-card-hover);
+  --border-color: var(--border-subtle);
+  --border-strong: var(--border-hover);
+
+  --success: #22C55E;
+  --success-soft: rgba(34, 197, 94, 0.12);
+  --warning: #F59E0B;
+  --warning-soft: rgba(245, 158, 11, 0.12);
+  --danger: #EF4444;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.48);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-base: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F1F5F9;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-hover: rgba(15, 23, 42, 0.18);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --accent-border: rgba(37, 99, 235, 0.28);
+  --nav-active-text: #2563EB;
+
+  --header-bg: rgba(255, 255, 255, 0.85);
+  --kbd-bg: rgba(15, 23, 42, 0.05);
+  --hero-glow: radial-gradient(600px circle at 20% 0%, rgba(59, 130, 246, 0.08), transparent 70%);
+
+  /* Category accents (light) */
+  --cat-pdf-color: #e11d48;
+  --cat-pdf-bg: rgba(225, 29, 72, 0.09);
+  --cat-pdf-border: rgba(225, 29, 72, 0.22);
+  --cat-image-color: #059669;
+  --cat-image-bg: rgba(5, 150, 105, 0.09);
+  --cat-image-border: rgba(5, 150, 105, 0.22);
+  --cat-developer-color: #2563eb;
+  --cat-developer-bg: rgba(37, 99, 235, 0.09);
+  --cat-developer-border: rgba(37, 99, 235, 0.22);
+  --cat-design-color: #9333ea;
+  --cat-design-bg: rgba(147, 51, 234, 0.09);
+  --cat-design-border: rgba(147, 51, 234, 0.22);
+  --cat-text-color: #d97706;
+  --cat-text-bg: rgba(217, 119, 6, 0.09);
+  --cat-text-border: rgba(217, 119, 6, 0.22);
+  --cat-utilities-color: #0891b2;
+  --cat-utilities-bg: rgba(8, 145, 178, 0.09);
+  --cat-utilities-border: rgba(8, 145, 178, 0.22);
+
+  /* Aliases for existing components */
+  --bg-page: var(--bg-base);
+  --bg-surface-elevated: var(--bg-card);
+  --bg-hover: var(--bg-card-hover);
+  --border-color: var(--border-subtle);
+  --border-strong: var(--border-hover);
+
+  --success: #15803D;
+  --success-soft: rgba(21, 128, 61, 0.1);
+  --warning: #B45309;
+  --warning-soft: rgba(180, 83, 9, 0.1);
+  --danger: #B91C1C;
+  --danger-soft: rgba(185, 28, 28, 0.1);
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.08);
+}

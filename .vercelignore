@@ -1,0 +1,15 @@
+server.py
+capacitor.config.json
+AGENTS.md
+PROJECT.md
+scripts/
+tools/utilities/hello-tool/
+.git/
+.env*
+*.keystore
+*.jks
+__pycache__/
+*.pyc
+www/
+android/
+node_modules/

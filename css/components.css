@@ -2668,3 +2668,221 @@
     top: calc(var(--header-height, 64px) + var(--space-4));
   }
 }
+
+/* Caption and Hashtag Counter (Creator) */
+.caption-counter [hidden] {
+  display: none;
+}
+
+.caption-counter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "editor"
+    "stats"
+    "limits"
+    "tags"
+    "status";
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.caption-counter > * {
+  min-width: 0;
+}
+
+.caption-counter-editor {
+  grid-area: editor;
+  gap: var(--space-3);
+}
+
+.caption-counter-stats {
+  grid-area: stats;
+}
+
+.caption-counter-limits {
+  grid-area: limits;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: var(--space-3);
+}
+
+.caption-counter-hashtags {
+  grid-area: tags;
+  gap: var(--space-3);
+}
+
+.caption-counter-status {
+  grid-area: status;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.caption-counter-textarea {
+  min-height: 190px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.caption-counter-hint {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.caption-counter-actions {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.caption-counter-actions .btn {
+  min-height: var(--touch-min);
+  flex: 1 1 150px;
+}
+
+.caption-counter-stat-value {
+  font-size: 1.5rem;
+}
+
+.caption-counter-limit-card,
+.caption-counter-tag-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-elevated);
+  min-width: 0;
+}
+
+.caption-counter-limit-card.is-over {
+  border-color: var(--danger);
+}
+
+.caption-counter-limit-head,
+.caption-counter-tag-summary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.caption-counter-limit-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.caption-counter-limit-badge.caption-counter-badge-near {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border-color: var(--warning);
+}
+
+.caption-counter-limit-badge.caption-counter-badge-over {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.caption-counter-limit-value-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.caption-counter-remaining {
+  font-family: var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.caption-counter-limit-card.is-over .caption-counter-remaining {
+  color: var(--danger);
+}
+
+.caption-counter-remaining-label,
+.caption-counter-usage {
+  margin: 0;
+  font-size: 0.84rem;
+}
+
+.caption-counter-track {
+  margin-top: var(--space-1);
+}
+
+.caption-counter-fill-warn {
+  background: var(--warning);
+}
+
+.caption-counter-fill-over {
+  background: var(--danger);
+}
+
+.caption-counter-tag-summary-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.caption-counter-warning {
+  background: var(--warning-soft);
+  border-color: var(--warning);
+  color: var(--text-primary);
+}
+
+.caption-counter-dup-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.caption-counter-dup-title {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.caption-counter-dup-text {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.caption-counter-dup-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.caption-counter-dup-chip {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--warning);
+}
+
+.caption-counter-dup-more {
+  font-size: 0.82rem;
+}
+
+@media (min-width: 960px) {
+  .caption-counter {
+    grid-template-columns: minmax(0, 1.15fr) minmax(340px, 1fr);
+    grid-template-areas:
+      "editor stats"
+      "editor limits"
+      "editor tags"
+      "status status";
+    column-gap: var(--space-6);
+    row-gap: var(--space-4);
+  }
+
+  .caption-counter-textarea {
+    min-height: 320px;
+  }
+}

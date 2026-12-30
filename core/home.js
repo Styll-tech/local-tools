@@ -1,7 +1,7 @@
 import { formatFileSize } from '../components/fileList.js';
 import { showToast } from '../components/toast.js';
 import { detectFileKind, getCompatibleToolIds, setPendingHandoff } from './handoff.js';
-import { CATEGORIES, getAll, getById, getCategoryLabel, searchTools } from './registry.js';
+import { CATEGORIES, getAll, getByCategory, getById, getCategoryLabel, searchTools } from './registry.js';
 import {
   clearRecentTools,
   getFavorites,
@@ -61,6 +61,8 @@ export function renderHome(container) {
   let viewMode = getViewMode();
   let dragDepth = 0;
   let pickerOpen = false;
+  let wheel = null;
+  let wheelToken = 0;
 
   const root = document.createElement('div');
   root.className = 'stack home-view';
@@ -429,12 +431,54 @@ export function renderHome(container) {
     quickSections.replaceChildren(frag);
   }
 
+  function buildWheelToolCards(categoryId) {
+    const favSet = new Set(getFavorites().filter((id) => getById(id)));
+    const frag = document.createDocumentFragment();
+    for (const tool of getByCategory(categoryId)) {
+      frag.appendChild(createToolCard(tool, favSet));
+    }
+    return frag;
+  }
+
+  function syncWheelSearchState() {
+    if (wheel) wheel.setSearchActive(Boolean(searchQuery.trim()) || activeCategory !== 'all');
+  }
+
+  function setBackgroundInert(inert) {
+    hero.inert = inert;
+    quickSections.inert = inert;
+    resultsContainer.inert = inert;
+  }
+
+  function initCategoryWheel() {
+    const token = ++wheelToken;
+    import('../components/categoryWheel.js')
+      .then(({ createCategoryWheel }) => {
+        if (token !== wheelToken || !root.isConnected) return;
+        const instance = createCategoryWheel({
+          categories: populatedCategories,
+          createToolCards: buildWheelToolCards,
+          onModeChange: setBackgroundInert
+        });
+        wheel = instance;
+        hero.after(instance.stage);
+        instance.relayout();
+        syncWheelSearchState();
+      })
+      .catch((err) => {
+        console.error('Category wheel failed to load:', err);
+        showToast('Category wheel could not load. All tools are still available below.', 'info');
+      });
+  }
+
   function updateResults() {
     syncViewToggle();
     const favIds = getFavorites().filter((id) => getById(id));
     const favSet = new Set(favIds);
     updateFavoritePillCount(favSet);
     renderQuickSections(favSet);
+    syncWheelSearchState();
+    if (wheel) wheel.refreshOpenCategory();
 
     const baseMatches = activeCategory === 'favorites'
       ? searchTools(searchQuery, 'all').filter((tool) => favSet.has(tool.id))
@@ -746,8 +790,14 @@ export function renderHome(container) {
   root.append(hero, quickSections, resultsContainer);
   container.replaceChildren(root);
   updateResults();
+  initCategoryWheel();
 
   return () => {
+    wheelToken += 1;
+    if (wheel) {
+      wheel.destroy();
+      wheel = null;
+    }
     searchInput.removeEventListener('input', handleSearchInput);
     filterBar.removeEventListener('click', handleFilterClick);
     viewToggleGroup.removeEventListener('click', handleViewToggleClick);

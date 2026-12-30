@@ -1,4 +1,4 @@
-const CACHE_NAME = 'localtools-pwa-v20';
+const CACHE_NAME = 'localtools-pwa-v21';
 
 const PRECACHE_URLS = [
   './',
@@ -18,6 +18,7 @@ const PRECACHE_URLS = [
   './core/router.js',
   './core/storage.js',
   './core/utils.js',
+  './components/categoryWheel.js',
   './components/commandPalette.js',
   './components/copy.js',
   './components/dataModal.js',
@@ -73,6 +74,13 @@ const PRECACHE_URLS = [
   './vendor/jszip/jszip.min.js',
   './vendor/marked/marked.esm.js',
   './vendor/dompurify/purify.es.mjs',
+  './vendor/gsap/index.js',
+  './vendor/gsap/gsap-core.js',
+  './vendor/gsap/CSSPlugin.js',
+  './vendor/gsap/Draggable.js',
+  './vendor/gsap/InertiaPlugin.js',
+  './vendor/gsap/utils/matrix.js',
+  './vendor/gsap/utils/VelocityTracker.js',
   './assets/icons/favicon.svg',
   './assets/icons/favicon-16.png',
   './assets/icons/favicon-32.png',

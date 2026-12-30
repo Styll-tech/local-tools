@@ -15,7 +15,8 @@ const IMAGE_TARGETS = [
   'crop-image',
   'metadata-stripper',
   'images-to-pdf',
-  'social-resize'
+  'social-resize',
+  'carousel-splitter'
 ];
 
 let pendingHandoff = null;

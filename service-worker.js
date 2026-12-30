@@ -1,4 +1,4 @@
-const CACHE_NAME = 'localtools-pwa-v17';
+const CACHE_NAME = 'localtools-pwa-v18';
 
 const PRECACHE_URLS = [
   './',
@@ -43,6 +43,8 @@ const PRECACHE_URLS = [
   './tools/image/metadata-stripper/tool.js',
   './tools/creator/social-resize/tool.js',
   './tools/creator/social-resize/canvas.js',
+  './tools/creator/carousel-splitter/tool.js',
+  './tools/creator/carousel-splitter/canvas.js',
   './tools/developer/json-formatter/tool.js',
   './tools/developer/base64/tool.js',
   './tools/developer/url-encoder/tool.js',

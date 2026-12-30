@@ -140,6 +140,15 @@ const TOOLS = [
     load: () => import('../tools/creator/social-resize/tool.js')
   },
   {
+    id: 'carousel-splitter',
+    name: 'Carousel Splitter',
+    category: 'creator',
+    description: 'Split one wide image into 2 to 10 numbered 1080×1350 or 1080×1080 carousel slides, then download slides one by one or all as a ZIP.',
+    keywords: ['carousel', 'splitter', 'split', 'instagram', 'slides', 'seamless', 'panorama', 'swipe', 'post', '1080', 'zip', 'creator'],
+    icon: svg('<rect x="2.5" y="5" width="5" height="14" rx="1"/><rect x="9.5" y="5" width="5" height="14" rx="1"/><rect x="16.5" y="5" width="5" height="14" rx="1"/>'),
+    load: () => import('../tools/creator/carousel-splitter/tool.js')
+  },
+  {
     id: 'json-formatter',
     name: 'JSON Formatter',
     category: 'developer',

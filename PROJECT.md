@@ -161,6 +161,7 @@ Legend: ✅ pure browser · 🟡 doable but limited/harder · 🔴 needs a backe
 
 ### Creator
 - [x] Resize for Reels, Posts and Stories ✅ (`social-resize` — presets 1080×1920, 1080×1080, 1080×1350, 1280×720; crop-to-fill with drag positioning or fit with background colour; JPG/PNG export)
+- [x] Carousel Splitter ✅ (`carousel-splitter` — one wide image into 2–10 slides at 1080×1350 or 1080×1080; crop-to-fill with drag positioning and preview slide dividers; numbered JPG/PNG download one by one or as ZIP via JSZip)
 
 ### Developer
 [ ] JSON formatter ✅ · [ ] JSON ⇄ CSV ✅ · [ ] JSON to TypeScript ✅ · [ ] Regex tester ✅ · [ ] Diff checker ✅ · [ ] Base64 ✅ · [ ] URL encode/decode ✅ · [ ] JWT decoder ✅ · [ ] Hash generator ✅ · [ ] UUID generator ✅ · [ ] Minifier/beautifier ✅ · [ ] HTML entities ✅ · [ ] Cron explainer ✅ · [ ] Timestamp converter ✅ · [ ] Snippet Vault ✅ · [ ] Markdown previewer ✅ · [ ] SQL formatter ✅ · [ ] YAML/XML ⇄ JSON ✅ · [ ] Fake data generator ✅ · [ ] HTTP status reference ✅ · [ ] API tester ✅ · [ ] Code to image ✅

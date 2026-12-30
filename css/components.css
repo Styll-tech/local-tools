@@ -2264,3 +2264,201 @@
     grid-row: 1 / span 2;
   }
 }
+
+/* Carousel Splitter (Creator) */
+.carousel-splitter [hidden] {
+  display: none;
+}
+
+.carousel-splitter-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.carousel-splitter-workspace > * {
+  min-width: 0;
+}
+
+.carousel-splitter-size-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.carousel-splitter-size-btn {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  min-height: var(--touch-min);
+  height: auto;
+  padding: var(--space-2) var(--space-3);
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+  text-align: left;
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.carousel-splitter-size-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+}
+
+.carousel-splitter-size-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--nav-active-text);
+}
+
+.carousel-splitter-size-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.carousel-splitter-size-dim {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.carousel-splitter-size-btn.is-active .carousel-splitter-size-dim {
+  color: var(--nav-active-text);
+  opacity: 0.85;
+}
+
+.carousel-splitter-hint {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.carousel-splitter-slider-head {
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.carousel-splitter-slider-value {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+}
+
+.carousel-splitter-preview-panel {
+  gap: var(--space-3);
+}
+
+.carousel-splitter-stage {
+  min-height: 200px;
+  overflow: hidden;
+}
+
+.carousel-splitter-empty {
+  margin: 0;
+  padding: var(--space-6) var(--space-3);
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.carousel-splitter-canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  outline-offset: 4px;
+}
+
+.carousel-splitter-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.carousel-splitter-preview-meta {
+  justify-content: space-between;
+}
+
+.carousel-splitter-actions .btn-primary {
+  flex: 1 1 200px;
+}
+
+.carousel-splitter-subtitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.carousel-splitter-slides-head {
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.carousel-splitter-slides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(132px, 100%), 1fr));
+  gap: var(--space-3);
+}
+
+.carousel-splitter-slide-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  min-width: 0;
+}
+
+.carousel-splitter-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: #ffffff;
+}
+
+.carousel-splitter-file-name {
+  margin: 0;
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.carousel-splitter-card-btn {
+  width: 100%;
+  min-height: var(--touch-min);
+  margin-top: auto;
+  padding: 0 var(--space-2);
+}
+
+@media (min-width: 960px) {
+  .carousel-splitter-workspace {
+    grid-template-columns: minmax(300px, 380px) minmax(0, 1fr);
+    column-gap: var(--space-6);
+    row-gap: var(--space-4);
+  }
+
+  .carousel-splitter-workspace > .carousel-splitter-settings {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .carousel-splitter-workspace > .carousel-splitter-export {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .carousel-splitter-workspace > .carousel-splitter-preview-panel {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}

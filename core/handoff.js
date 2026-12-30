@@ -14,7 +14,8 @@ const IMAGE_TARGETS = [
   'convert-image',
   'crop-image',
   'metadata-stripper',
-  'images-to-pdf'
+  'images-to-pdf',
+  'social-resize'
 ];
 
 let pendingHandoff = null;

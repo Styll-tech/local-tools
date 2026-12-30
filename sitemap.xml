@@ -14,6 +14,7 @@
   <url><loc>./#/tool/convert-image</loc></url>
   <url><loc>./#/tool/crop-image</loc></url>
   <url><loc>./#/tool/metadata-stripper</loc></url>
+  <url><loc>./#/tool/social-resize</loc></url>
   <url><loc>./#/tool/json-formatter</loc></url>
   <url><loc>./#/tool/base64</loc></url>
   <url><loc>./#/tool/url-encoder</loc></url>

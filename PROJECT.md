@@ -87,7 +87,7 @@ Create only what the current task needs.
 /assets/       icons, logo, images
 ```
 
-**Categories:** `pdf`, `image`, `developer`, `design`, `text`, `converters`, `utilities`
+**Categories:** `pdf`, `image`, `creator`, `design`, `text`, `converters`, `utilities`, `developer` (order in `/core/registry.js` controls sidebar and home order; `developer` is last)
 
 ---
 
@@ -158,6 +158,9 @@ Legend: ✅ pure browser · 🟡 doable but limited/harder · 🔴 needs a backe
 
 ### Image
 [ ] Compress ✅ · [ ] Resize ✅ · [ ] Crop/rotate/flip ✅ · [ ] Convert (PNG/JPG/WebP/AVIF/BMP) ✅ · [ ] To Base64 ✅ · [ ] Color picker from image ✅ · [ ] Watermark/text ✅ · [ ] Blur/pixelate ✅ · [ ] Meme maker ✅ · [ ] Favicon generator ✅ · [ ] Collage ✅ · [ ] EXIF viewer/remover ✅ · [ ] SVG optimizer ✅ · [ ] Background remover 🟡 · [ ] Upscale 🟡 · [ ] HEIC to JPG 🟡
+
+### Creator
+- [x] Resize for Reels, Posts and Stories ✅ (`social-resize` — presets 1080×1920, 1080×1080, 1080×1350, 1280×720; crop-to-fill with drag positioning or fit with background colour; JPG/PNG export)
 
 ### Developer
 [ ] JSON formatter ✅ · [ ] JSON ⇄ CSV ✅ · [ ] JSON to TypeScript ✅ · [ ] Regex tester ✅ · [ ] Diff checker ✅ · [ ] Base64 ✅ · [ ] URL encode/decode ✅ · [ ] JWT decoder ✅ · [ ] Hash generator ✅ · [ ] UUID generator ✅ · [ ] Minifier/beautifier ✅ · [ ] HTML entities ✅ · [ ] Cron explainer ✅ · [ ] Timestamp converter ✅ · [ ] Snippet Vault ✅ · [ ] Markdown previewer ✅ · [ ] SQL formatter ✅ · [ ] YAML/XML ⇄ JSON ✅ · [ ] Fake data generator ✅ · [ ] HTTP status reference ✅ · [ ] API tester ✅ · [ ] Code to image ✅

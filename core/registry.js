@@ -4,11 +4,12 @@ const svg = (paths) =>
 export const CATEGORIES = [
   { id: 'pdf', label: 'PDF' },
   { id: 'image', label: 'Image' },
-  { id: 'developer', label: 'Developer' },
+  { id: 'creator', label: 'Creator' },
   { id: 'design', label: 'Design' },
   { id: 'text', label: 'Text' },
   { id: 'converters', label: 'Converters' },
-  { id: 'utilities', label: 'Utilities' }
+  { id: 'utilities', label: 'Utilities' },
+  { id: 'developer', label: 'Developer' }
 ];
 
 const TOOLS = [
@@ -128,6 +129,15 @@ const TOOLS = [
     keywords: ['image', 'exif', 'metadata', 'privacy', 'gps', 'strip', 'clean'],
     icon: svg('<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>'),
     load: () => import('../tools/image/metadata-stripper/tool.js')
+  },
+  {
+    id: 'social-resize',
+    name: 'Resize for Reels, Posts and Stories',
+    category: 'creator',
+    description: 'Resize and crop images for Reels, Stories, posts, and YouTube thumbnails, then download as JPG or PNG.',
+    keywords: ['reels', 'story', 'stories', 'instagram', 'social', 'youtube', 'thumbnail', 'post', 'resize', 'crop', '1080', 'creator'],
+    icon: svg('<rect x="3" y="3" width="18" height="18" rx="2"/><rect x="8" y="6" width="8" height="12" rx="1"/>'),
+    load: () => import('../tools/creator/social-resize/tool.js')
   },
   {
     id: 'json-formatter',

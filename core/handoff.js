@@ -16,7 +16,8 @@ const IMAGE_TARGETS = [
   'metadata-stripper',
   'images-to-pdf',
   'social-resize',
-  'carousel-splitter'
+  'carousel-splitter',
+  'thumbnail-maker'
 ];
 
 let pendingHandoff = null;

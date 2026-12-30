@@ -2462,3 +2462,209 @@
     grid-row: 1 / span 2;
   }
 }
+
+/* Thumbnail Maker (Creator) */
+.thumbnail-maker [hidden] {
+  display: none;
+}
+
+.thumbnail-maker-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "preview"
+    "text"
+    "background"
+    "layouts"
+    "export";
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.thumbnail-maker-workspace > * {
+  min-width: 0;
+}
+
+.thumbnail-maker-preview-panel {
+  grid-area: preview;
+  gap: var(--space-3);
+}
+
+.thumbnail-maker-text {
+  grid-area: text;
+}
+
+.thumbnail-maker-background {
+  grid-area: background;
+}
+
+.thumbnail-maker-layouts {
+  grid-area: layouts;
+}
+
+.thumbnail-maker-export {
+  grid-area: export;
+}
+
+.thumbnail-maker-mode-row,
+.thumbnail-maker-layer-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.thumbnail-maker-align-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.thumbnail-maker-mode-btn,
+.thumbnail-maker-layer-tab,
+.thumbnail-maker-align-btn,
+.thumbnail-maker-layout-btn {
+  min-height: var(--touch-min);
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.thumbnail-maker-mode-btn:hover,
+.thumbnail-maker-layer-tab:hover,
+.thumbnail-maker-align-btn:hover,
+.thumbnail-maker-layout-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+}
+
+.thumbnail-maker-mode-btn.is-active,
+.thumbnail-maker-layer-tab.is-active,
+.thumbnail-maker-align-btn.is-active,
+.thumbnail-maker-layout-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--nav-active-text);
+}
+
+.thumbnail-maker-layout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.thumbnail-maker-layout-btn {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  height: auto;
+  min-height: 68px;
+  padding: var(--space-2) var(--space-1);
+  white-space: normal;
+}
+
+.thumbnail-maker-layout-icon {
+  flex-shrink: 0;
+}
+
+.thumbnail-maker-layout-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.thumbnail-maker-color-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.thumbnail-maker-color-input {
+  width: 72px;
+  flex-shrink: 0;
+}
+
+.thumbnail-maker-color-value,
+.thumbnail-maker-slider-value {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+}
+
+.thumbnail-maker-slider-head {
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.thumbnail-maker-hint {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.thumbnail-maker-textarea {
+  resize: vertical;
+  min-height: 68px;
+  line-height: 1.4;
+}
+
+.thumbnail-maker-stage {
+  padding: var(--space-2);
+}
+
+.thumbnail-maker-canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  outline-offset: 4px;
+  cursor: grab;
+}
+
+.thumbnail-maker-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.thumbnail-maker-preview-meta {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.thumbnail-maker-file-info {
+  margin: 0;
+  font-size: 0.84rem;
+  overflow-wrap: anywhere;
+}
+
+.thumbnail-maker-remove-photo {
+  align-self: flex-start;
+}
+
+.thumbnail-maker-actions .btn-primary {
+  flex: 1 1 200px;
+}
+
+@media (min-width: 960px) {
+  .thumbnail-maker-workspace {
+    grid-template-columns: minmax(320px, 400px) minmax(0, 1fr);
+    grid-template-areas:
+      "background preview"
+      "layouts preview"
+      "text preview"
+      "export preview";
+    column-gap: var(--space-6);
+    row-gap: var(--space-4);
+  }
+
+  .thumbnail-maker-preview-panel {
+    position: sticky;
+    top: calc(var(--header-height, 64px) + var(--space-4));
+  }
+}

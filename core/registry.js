@@ -149,6 +149,15 @@ const TOOLS = [
     load: () => import('../tools/creator/carousel-splitter/tool.js')
   },
   {
+    id: 'thumbnail-maker',
+    name: 'Thumbnail Maker',
+    category: 'creator',
+    description: 'Create 1280×720 thumbnails with a photo or plain colour background, draggable title and subtitle text, outlines, shadows and layouts. Download PNG or JPG.',
+    keywords: ['thumbnail', 'youtube', '1280x720', 'banner', 'title', 'text', 'cover', 'clickbait', 'creator'],
+    icon: svg('<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M6.5 10h8M6.5 14.5h11"/>'),
+    load: () => import('../tools/creator/thumbnail-maker/tool.js')
+  },
+  {
     id: 'json-formatter',
     name: 'JSON Formatter',
     category: 'developer',
